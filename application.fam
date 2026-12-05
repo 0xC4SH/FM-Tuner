@@ -1,0 +1,13 @@
+App(
+    appid="fm_tuner",
+    name="FM Tuner",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="fm_tuner_app",
+    sources=["fm_tuner.c", "tea5767.c", "storage_io.c", "cli_diag.c"],
+    stack_size=4 * 1024,
+    fap_category="GPIO",
+    fap_icon="images/radio.png",
+    fap_author="0xC4SH",
+    fap_version=(1, 0),
+    fap_description="Low-noise FM radio for the TEA5767 module with favorites, direct frequency input and a spectrum scanner",
+)
