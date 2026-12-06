@@ -3,7 +3,9 @@
 A low-noise FM radio app for the Flipper Zero that controls a cheap **TEA5767** FM module over I²C.
 Audio comes out of the module's own headphone jack.
 
-![screenshot](images/screenshot.png)
+| Radio | Menu | Settings |
+|:-----:|:----:|:--------:|
+| ![Radio screen](images/screenshot_radio.png) | ![Menu](images/screenshot_menu.png) | ![Settings](images/screenshot_settings.png) |
 
 ## Features
 
@@ -45,7 +47,7 @@ Plug the telescopic antenna into the jack with the antenna symbol and your headp
 2. Copy it to `SD Card/apps/GPIO/` (with qFlipper or the Flipper mobile app).
 3. Start it under **Apps → GPIO → FM Tuner**.
 
-Built against the official firmware **1.5.1**. If you see *API mismatch*, build it for your firmware (see below).
+Built against the latest official firmware (API 87.1). If you see *API mismatch*, build it for your firmware (see below).
 
 ## Controls
 
