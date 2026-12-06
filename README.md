@@ -25,7 +25,7 @@ Audio comes out of the module's own headphone jack.
 
 - Flipper Zero
 - TEA5767 FM module (the common blue breakout board with antenna and headphone jacks)
-- 4 female–female jumper wires
+- 4 male–female jumper wires (male into the Flipper's GPIO header, female onto the module's pins)
 
 ### Wiring
 
